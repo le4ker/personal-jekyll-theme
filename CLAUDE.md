@@ -110,6 +110,14 @@ Chaque catégorie et chaque tag doit avoir sa page dans `categories/` et `tags/`
 - Les workflows tournent sur `ubuntu-24.04` (et non `ubuntu-latest`) pour éviter
   qu'un changement d'image GitHub ne casse le déploiement. Le monter quand GitHub
   annoncera le retrait de cette image.
+- Dependabot (`.github/dependabot.yml`) ouvre chaque mois une pull request pour
+  les gems, une pour les actions GitHub et, au besoin, une pour l'image Docker.
+  Rien n'est fusionné automatiquement : vérifier que la CI est verte avant de
+  fusionner. Les montées de version de Ruby restent manuelles.
+- Thème d'origine (le4ker/personal-jekyll-theme) : ne jamais fusionner sa branche
+  ni utiliser « Sync fork » (risque d'effacer le site). Reprendre ses changements
+  utiles un par un. Point de départ du fork : 2 mars 2026 (commit `74d4372`),
+  version 10.5.0 comparée le 27 décembre 2026 : rien à reprendre.
 - `Gemfile.lock` couvre Linux et macOS (Intel et ARM). Après une modification du
   `Gemfile`, le régénérer avec `bundle lock` et le committer.
 - `jekyll-spaceship` n'est plus maintenu (dernière version en 2021) ; il a besoin

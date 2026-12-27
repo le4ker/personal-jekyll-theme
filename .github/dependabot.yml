@@ -1,0 +1,38 @@
+# Dependabot : propose par pull request les mises à jour des dépendances.
+# Rien n'est fusionné automatiquement : chaque proposition passe par la CI
+# (ci.yml) et attend une fusion manuelle.
+version: 2
+updates:
+  # Gems Ruby (Gemfile / Gemfile.lock), regroupées en une seule proposition
+  - package-ecosystem: "bundler"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      gems:
+        patterns: ["*"]
+    commit-message:
+      prefix: "build"
+
+  # Actions utilisées par les workflows
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "ci"
+
+  # Image Ruby du Dockerfile : correctifs seulement. Un changement de version
+  # de Ruby se fait à la main, avec .ruby-version et le Gemfile.lock.
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    ignore:
+      - dependency-name: "ruby"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+    commit-message:
+      prefix: "build"
