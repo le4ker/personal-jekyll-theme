@@ -163,6 +163,9 @@ social:
   - icon: "rss"
     url: "/feed.xml"
 
+# Lien de soutien, affiché en fin d'article avec « soutien: true »
+soutien-url: "https://buymeacoffee.com/manubarnum"
+
 # NB! Tread carefully if you want to change the variables below this point!
 
 # Sections shown in the index page

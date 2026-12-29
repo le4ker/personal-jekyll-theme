@@ -34,6 +34,10 @@
             {{ page.content | markdownify }}
           </section>
 
+          {% if page.soutien and site.soutien-url %}
+          {% include soutien.html %}
+          {% endif %}
+
           {% include share.html %}
           {% include comments.html %}
 

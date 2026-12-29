@@ -51,6 +51,7 @@ sans erreur, puis à relire la page générée.
 | Parcours professionnel (frise chronologique)         | `_config.yml` → `events` (du plus récent au plus ancien) |
 | Texte de présentation (« À propos », bas d'article) | `_config.yml` → `author_blurb`                |
 | Réseaux sociaux                                      | `_config.yml` → `social`                      |
+| Lien de soutien (articles avec `soutien: true`)      | `_config.yml` → `soutien-url`, `_includes/soutien.html` |
 | Formulaire de contact (identifiant Formspree)        | `_config.yml` → `formspree-id`                |
 | Image d'aperçu des partages (LinkedIn…), 1200 × 630  | `_config.yml` → `og-image`, `img/apercu-partage.jpg` |
 | Sections affichées sur l'accueil et libellés du menu | `_config.yml` → `pages_list`                  |

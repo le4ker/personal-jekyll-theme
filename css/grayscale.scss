@@ -88,6 +88,18 @@ p {
   }
 }
 
+// Encadré de soutien en fin d'article
+.soutien {
+  margin: 2rem 0 1.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 0.25rem solid var(--secondary-color);
+  background-color: var(--secondary-subtle);
+
+  p {
+    margin: 0;
+  }
+}
+
 // Justify the author blurb text and ensure proper centering within parent
 .blurb {
   text-align: justify;

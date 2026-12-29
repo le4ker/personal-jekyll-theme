@@ -7,6 +7,7 @@ description: "Une extension pour le CMS Grav 2 qui permet de redimensionner une 
 date: 2026-12-04 13:00:00 +0100
 category: Projets
 tags: ["grav", "javascript", "php", "open-source"]
+soutien: true
 ---
 
 [Grav](https://getgrav.org) est un CMS sans base de données : les pages sont de
